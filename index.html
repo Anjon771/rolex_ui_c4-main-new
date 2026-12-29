@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Depth | Watches that go down with you</title>
+<meta name="description" content="A watch shop page where a diving watch sinks to 300 metres as you scroll, with ten watches to choose.">
+<link rel="icon" href="img/dive.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Depth</a>
+  <nav aria-label="Main"><a href="#make">The dive</a><a href="#menu">Watches</a><a href="#about">Service</a><a href="#find">Strap</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="water" aria-hidden="true"></div>
+  <h1><span><i>Time runs,</i></span> <span><i>it swims</i></span></h1>
+  <div class="prod"><img src="img/dive.webp" alt="A steel diving watch with a black dial" width="491" height="741"></div>
+  <div class="say"><p>Ten mechanical watches for wet, cold and dark places. And for the office.</p><a class="btn" href="#menu">See the watches</a></div>
+</div></section>
+
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><div class="tank"><img class="wat" src="img/dive.webp" alt="" width="491" height="741"><i class="bub" style="--x:4%;--s:8px"></i><i class="bub" style="--x:41%;--s:15px"></i><i class="bub" style="--x:78%;--s:22px"></i><i class="bub" style="--x:23%;--s:29px"></i><i class="bub" style="--x:60%;--s:14px"></i><i class="bub" style="--x:5%;--s:21px"></i><i class="bub" style="--x:42%;--s:28px"></i><i class="bub" style="--x:79%;--s:13px"></i><i class="bub" style="--x:24%;--s:20px"></i><i class="bub" style="--x:61%;--s:27px"></i><i class="bub" style="--x:6%;--s:12px"></i><i class="bub" style="--x:43%;--s:19px"></i><i class="bub" style="--x:80%;--s:26px"></i><i class="bub" style="--x:25%;--s:11px"></i><svg class="fish" viewBox="0 0 120 60"><path d="M4 30Q40-6 84 26L114 6V54L84 34Q40 66 4 30Z" fill="currentColor"/><circle cx="28" cy="26" r="4" fill="#04202e"/></svg></div><b id="depth">0 m</b></div>
+  <div><h2>The dive</h2><ol id="steps">
+    <li><h3>Turn the ring</h3><p>The arrow meets the minute hand. Now you have a clock.</p></li>
+    <li><h3>Forty metres</h3><p>Red is gone, everything is blue. The seconds go on.</p></li>
+    <li><h3>One hundred and fifty</h3><p>Fish with better lamps than yours.</p></li>
+    <li><h3>Three hundred</h3><p>Nobody goes here. Your watch could.</p></li>
+  </ol></div>
+</div></div></section>
+
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Watches</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
+
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Every five years</h2><p class="rise">We open it, clean 220 parts, oil them, and put it under pressure. It comes back with a date and a name.</p><p class="rise">Most of the time there is nothing wrong. It just likes the attention.</p></div>
+  <div class="pic2 rise"><img src="img/blue.webp" alt="A steel watch with a red and blue ring" width="513" height="795" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/white.webp" alt="A steel watch with a white dial" width="469" height="740" loading="lazy"></div>
+  <div><h2 class="rise">It should move a little</h2><p class="rise">One finger should fit under the clasp. We take out links for free, and keep them for you.</p><p class="rise"><a class="btn" href="#menu">Choose a watch</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(33vw,530px)"><span style="--i:0">D</span><span style="--i:1">e</span><span style="--i:2">p</span><span style="--i:3">t</span><span style="--i:4">h</span></p><div class="wrap foot"><p>Come up slowly.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
+</html>

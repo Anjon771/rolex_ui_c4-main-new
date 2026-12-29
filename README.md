@@ -1,11 +1,20 @@
-Follow for more from ig: @Countrol4Offical
+# Depth
 
-Run This Comments
+A shop for diving watches. As you scroll, a watch sinks to three hundred metres. The original phone app is kept in `flutter-app`. It works on phones and computers.
 
-$flutter pub get
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-$flutter run
+## Run it
 
-![Ekran Görüntüsü (160)](https://user-images.githubusercontent.com/47148545/149357416-35b40e2b-d5a4-4857-ac41-720de75a6db5.png)
-![Ekran Görüntüsü (161)](https://user-images.githubusercontent.com/47148545/149357427-2c41c38e-ae3a-4cb0-90f5-a56290f09087.png)
-![Ekran Görüntüsü (163)](https://user-images.githubusercontent.com/47148545/149357437-d7dabfb2-d06a-4102-aff1-57819e1907d9.png)
+Open `index.html` in a browser. There is nothing to install.
+
+## Change it
+
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
+
+This is a demo. Orders are not sent anywhere.
+
+## Source
+
+Based on a Flutter app by @Countrol4Offical. The page, styles and scripts were rewritten; the images come from the original.
